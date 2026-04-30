@@ -607,7 +607,7 @@ function TrackingSystem() {
             'Safe Zone'
           ),
           React.createElement('div', { className: 'leg-item' },
-            React.createElement('div', { className: 'leg-box', style: { background: '#f59e0b' } }),
+            React.createElement('div', { className: 'leg-box', style: { background: '#fc044f' } }),
             'Dara (Child)'
           ),
           React.createElement('div', { className: 'leg-item' },
